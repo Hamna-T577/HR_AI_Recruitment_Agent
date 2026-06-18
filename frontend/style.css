@@ -1,0 +1,33 @@
+body {
+
+    font-family: Arial;
+    background-color: rgb(237, 237, 199);
+    margin: 30px;
+}
+
+textarea {
+
+    width: 700px;
+}
+
+button {
+
+    padding: 10px;
+
+    cursor: pointer;
+
+    margin-top: 10px;
+}
+
+table {
+
+    border-collapse: collapse;
+
+    width: 100%;
+}
+
+th,
+td {
+
+    padding: 10px;
+}
